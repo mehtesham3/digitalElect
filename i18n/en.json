@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "contact": "Contact",
+    "requestRepair": "Request Repair",
+    "call": "Call"
+  },
+  "hero": {
+    "headline": "Trust Your Tech with Digital Enterprises",
+    "subheadline": "Singrauli's Premium Hub for Laptops, Printers, Cameras, Expert Repairs & Hardware Installations.",
+    "ctaProducts": "Browse Products & Accessories",
+    "ctaRepair": "Request Repair or Installation"
+  },
+  "footer": {
+    "phoneWhatsapp": "Phone & WhatsApp",
+    "quickLinks": "Quick Links",
+    "brands": "Brands",
+    "getDirections": "Get Directions",
+    "call": "Call",
+    "chatWhatsapp": "Chat on WhatsApp",
+    "openNow": "Open now",
+    "closedNow": "Closed now"
+  },
+  "forms": {
+    "drawerTitle": "Request Repair or Service",
+    "selectServices": "Select Services",
+    "yourName": "Your Name",
+    "phoneLabel": "Phone / WhatsApp Number",
+    "visitNeeded": "Home/office visit needed?",
+    "problemNote": "Short Problem Note",
+    "sendWhatsapp": "Send on WhatsApp",
+    "enquiryTitle": "Send an Enquiry",
+    "topic": "Topic",
+    "message": "Message"
+  }
+}

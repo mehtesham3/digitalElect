@@ -1,0 +1,109 @@
+{
+  "_note": "Sample seed data for Digital Enterprises. All sample products have price: 0 ('Call for price') and should be replaced or updated in Admin.",
+  "products": [
+    {
+      "id": "sample-prod-1",
+      "title": "HP Everyday Laptop (Sample)",
+      "brand": "HP",
+      "category": "systems",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000001000
+    },
+    {
+      "id": "sample-prod-2",
+      "title": "Lenovo Desktop CPU Assembly (Sample)",
+      "brand": "Lenovo",
+      "category": "systems",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000002000
+    },
+    {
+      "id": "sample-prod-3",
+      "title": "Epson EcoTank Inkjet Printer (Sample)",
+      "brand": "Epson",
+      "category": "peripherals",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000003000
+    },
+    {
+      "id": "sample-prod-4",
+      "title": "Hikvision CCTV Camera Kit (Sample)",
+      "brand": "Hikvision",
+      "category": "peripherals",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000004000
+    },
+    {
+      "id": "sample-prod-5",
+      "title": "D-Link Wireless Router (Sample)",
+      "brand": "D-Link",
+      "category": "peripherals",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000005000
+    },
+    {
+      "id": "sample-prod-6",
+      "title": "SanDisk USB Pen Drive & Printer Ink (Sample)",
+      "brand": "SanDisk",
+      "category": "consumables",
+      "price": 0,
+      "inStock": true,
+      "imageUrl": "",
+      "createdAt": 1700000006000
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-1",
+      "name": "Laptop Screen Replacement",
+      "classification": "repair",
+      "description": "Display panel replacement and hinge inspection for laptops.",
+      "createdAt": 1700000001000
+    },
+    {
+      "id": "svc-2",
+      "name": "Chip-Level Diagnostics & Repair",
+      "classification": "repair",
+      "description": "Board-level fault diagnosis and repair for laptops and desktops.",
+      "createdAt": 1700000002000
+    },
+    {
+      "id": "svc-3",
+      "name": "Printer Servicing & Ink Refill",
+      "classification": "repair",
+      "description": "Printhead cleaning, paper feed servicing, and ink refilling.",
+      "createdAt": 1700000003000
+    },
+    {
+      "id": "svc-4",
+      "name": "On-Site CCTV Installation",
+      "classification": "installation",
+      "description": "Camera mounting, cabling, and DVR/NVR setup at homes and businesses.",
+      "createdAt": 1700000004000
+    },
+    {
+      "id": "svc-5",
+      "name": "On-Site Networking Setup",
+      "classification": "installation",
+      "description": "Router configuration, LAN cabling, and Wi-Fi coverage setup.",
+      "createdAt": 1700000005000
+    },
+    {
+      "id": "svc-6",
+      "name": "Custom PC Assembly & RAM/SSD Upgrade",
+      "classification": "upgrade",
+      "description": "Custom CPU builds, SSD storage upgrades, and memory expansion.",
+      "createdAt": 1700000006000
+    }
+  ]
+}
