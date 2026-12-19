@@ -67,8 +67,8 @@ export const BUSINESS: BusinessConfig = {
   directionsNote: '[PLACEHOLDER: HOW TO FIND US — LANDMARKS & FLOOR]',
   email: '[PLACEHOLDER: EMAIL]',
   // Digits to complete
-  phones: ['9826503xxx', '9926589xxx', '9425967xxx'],
-  whatsappNumber: '9826503xxx',
+  phones: ['9826503111', '9926589xxx', '9425967520'],
+  whatsappNumber: '9826503111',
   hours: {
     open: '10:00',
     // [CONFIRM: earlier brief said 9 PM]
@@ -79,7 +79,7 @@ export const BUSINESS: BusinessConfig = {
   rating: {
     score: 4.7,
     source: 'Google Maps',
-    note: 'As seen on Google Maps',
+    //note: 'As seen on Google Maps',
   },
   // Plain text wordmarks, no endorsement claims
   brands: [
@@ -113,7 +113,7 @@ export const BUSINESS: BusinessConfig = {
   ],
   social: {
     googleMaps: 'https://maps.app.goo.gl/uC27oRDrcmEYYPmM7',
-    whatsapp: 'https://wa.me/919826503xxx',
+    whatsapp: 'https://wa.me/919826503111',
   },
   adminPin: process.env.NEXT_PUBLIC_ADMIN_PIN ?? '',
   web3formsAccessKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? '',
