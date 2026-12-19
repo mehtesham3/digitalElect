@@ -79,7 +79,7 @@ export const BUSINESS: BusinessConfig = {
   rating: {
     score: 4.7,
     source: 'Google Maps',
-    //note: 'As seen on Google Maps',
+    note: 'As seen on Google Maps',
   },
   // Plain text wordmarks, no endorsement claims
   brands: [
