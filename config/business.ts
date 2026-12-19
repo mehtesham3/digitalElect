@@ -68,7 +68,7 @@ export const BUSINESS: BusinessConfig = {
   email: '[PLACEHOLDER: EMAIL]',
   // Digits to complete
   phones: ['9826503111', '9926589xxx', '9425967520'],
-  whatsappNumber: '9826503111',
+  whatsappNumber: '9425967570',
   hours: {
     open: '10:00',
     // [CONFIRM: earlier brief said 9 PM]
@@ -113,7 +113,7 @@ export const BUSINESS: BusinessConfig = {
   ],
   social: {
     googleMaps: 'https://maps.app.goo.gl/uC27oRDrcmEYYPmM7',
-    whatsapp: 'https://wa.me/919826503111',
+    whatsapp: 'https://wa.me/919425967570',
   },
   adminPin: process.env.NEXT_PUBLIC_ADMIN_PIN ?? '',
   web3formsAccessKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? '',
